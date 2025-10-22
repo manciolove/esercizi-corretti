@@ -1,0 +1,2 @@
+# esercizi corretti
+Numero perfetto
